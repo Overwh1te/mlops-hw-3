@@ -1,0 +1,97 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-nimbus_agent}
+      POSTGRES_USER: ${POSTGRES_USER:-nimbus}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-nimbus_secret_2026}
+    ports:
+      - "5434:5432"
+    volumes:
+      - pg_nimbus_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-nimbus} -d ${POSTGRES_DB:-nimbus_agent}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    ports:
+      - "${PHOENIX_PORT:-6006}:6006"
+      - "4317:4317"
+
+  domain-api:
+    build:
+      context: .
+      dockerfile: app/domain_api/Dockerfile
+    environment:
+      INITIAL_STATE_PATH: /app/data/service_state.json
+      TOKEN_ALICE: ${TOKEN_ALICE}
+      TOKEN_ANTON: ${TOKEN_ANTON}
+      TOKEN_OLGA: ${TOKEN_OLGA}
+      TOKEN_BORIS: ${TOKEN_BORIS}
+    volumes:
+      - ./data:/app/data:ro
+      - domain_state_data:/app/state
+    ports:
+      - "${DOMAIN_PORT:-8001}:8001"
+
+  vllm:
+    image: vllm/vllm-openai:v0.6.6.post1
+    command: >
+      --model ${LLM_MODEL:-Qwen/Qwen2.5-3B-Instruct}
+      --served-model-name ${LLM_MODEL:-Qwen/Qwen2.5-3B-Instruct}
+      --gpu-memory-utilization 0.85
+      --max-model-len 4096
+      --dtype half
+      --enable-auto-tool-choice
+      --tool-call-parser hermes
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  agent-api:
+    build:
+      context: .
+      dockerfile: app/agent_api/Dockerfile
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:-nimbus_agent}
+      POSTGRES_USER: ${POSTGRES_USER:-nimbus}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-nimbus_secret_2026}
+      DOMAIN_API_URL: http://domain-api:8001
+      LLM_BASE_URL: http://vllm:8000/v1
+      LLM_API_KEY: ${LLM_API_KEY:-local-vllm-key}
+      LLM_MODEL: ${LLM_MODEL:-Qwen/Qwen2.5-3B-Instruct}
+      PHOENIX_COLLECTOR_ENDPOINT: http://phoenix:4317
+      AGENT_CONFIG: ${AGENT_CONFIG:-baseline}
+      TOKEN_ALICE: ${TOKEN_ALICE}
+      TOKEN_ANTON: ${TOKEN_ANTON}
+      TOKEN_OLGA: ${TOKEN_OLGA}
+      TOKEN_BORIS: ${TOKEN_BORIS}
+    volumes:
+      - ./data:/app/data:ro
+      - ./configs:/app/configs:ro
+      - ./artifacts:/app/artifacts
+      - hf_cache:/root/.cache/huggingface
+    ports:
+      - "${AGENT_PORT:-8080}:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      domain-api:
+        condition: service_started
+
+volumes:
+  pg_nimbus_data:
+  domain_state_data:
+  hf_cache:

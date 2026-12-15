@@ -1,0 +1,225 @@
+{
+  "config": "candidate",
+  "concurrency": 1,
+  "total_requests": 30,
+  "success_count": 30,
+  "error_count": 0,
+  "success_rate": 1.0,
+  "rps": 0.595,
+  "ttft_p50_ms": 1489.73,
+  "ttft_p95_ms": 2181.27,
+  "total_p50_ms": 1497.9,
+  "total_p95_ms": 2189.34,
+  "raw_records": [
+    {
+      "idx": 0,
+      "ok": true,
+      "ttft_ms": 795.36,
+      "total_ms": 803.53,
+      "error": null
+    },
+    {
+      "idx": 1,
+      "ok": true,
+      "ttft_ms": 1703.42,
+      "total_ms": 1711.41,
+      "error": null
+    },
+    {
+      "idx": 2,
+      "ok": true,
+      "ttft_ms": 2018.27,
+      "total_ms": 2027.04,
+      "error": null
+    },
+    {
+      "idx": 3,
+      "ok": true,
+      "ttft_ms": 2119.54,
+      "total_ms": 2128.0,
+      "error": null
+    },
+    {
+      "idx": 4,
+      "ok": true,
+      "ttft_ms": 1506.37,
+      "total_ms": 1514.02,
+      "error": null
+    },
+    {
+      "idx": 5,
+      "ok": true,
+      "ttft_ms": 1324.48,
+      "total_ms": 1332.48,
+      "error": null
+    },
+    {
+      "idx": 6,
+      "ok": true,
+      "ttft_ms": 1422.33,
+      "total_ms": 1430.51,
+      "error": null
+    },
+    {
+      "idx": 7,
+      "ok": true,
+      "ttft_ms": 2197.28,
+      "total_ms": 2206.73,
+      "error": null
+    },
+    {
+      "idx": 8,
+      "ok": true,
+      "ttft_ms": 2181.27,
+      "total_ms": 2189.34,
+      "error": null
+    },
+    {
+      "idx": 9,
+      "ok": true,
+      "ttft_ms": 1508.34,
+      "total_ms": 1516.51,
+      "error": null
+    },
+    {
+      "idx": 10,
+      "ok": true,
+      "ttft_ms": 1325.27,
+      "total_ms": 1332.74,
+      "error": null
+    },
+    {
+      "idx": 11,
+      "ok": true,
+      "ttft_ms": 1483.93,
+      "total_ms": 1491.95,
+      "error": null
+    },
+    {
+      "idx": 12,
+      "ok": true,
+      "ttft_ms": 2046.71,
+      "total_ms": 2054.52,
+      "error": null
+    },
+    {
+      "idx": 13,
+      "ok": true,
+      "ttft_ms": 2125.16,
+      "total_ms": 2133.11,
+      "error": null
+    },
+    {
+      "idx": 14,
+      "ok": true,
+      "ttft_ms": 1483.02,
+      "total_ms": 1490.99,
+      "error": null
+    },
+    {
+      "idx": 15,
+      "ok": true,
+      "ttft_ms": 1307.14,
+      "total_ms": 1314.89,
+      "error": null
+    },
+    {
+      "idx": 16,
+      "ok": true,
+      "ttft_ms": 1472.66,
+      "total_ms": 1480.46,
+      "error": null
+    },
+    {
+      "idx": 17,
+      "ok": true,
+      "ttft_ms": 2096.16,
+      "total_ms": 2104.23,
+      "error": null
+    },
+    {
+      "idx": 18,
+      "ok": true,
+      "ttft_ms": 2078.29,
+      "total_ms": 2086.88,
+      "error": null
+    },
+    {
+      "idx": 19,
+      "ok": true,
+      "ttft_ms": 1476.03,
+      "total_ms": 1484.01,
+      "error": null
+    },
+    {
+      "idx": 20,
+      "ok": true,
+      "ttft_ms": 1311.57,
+      "total_ms": 1319.31,
+      "error": null
+    },
+    {
+      "idx": 21,
+      "ok": true,
+      "ttft_ms": 1424.25,
+      "total_ms": 1431.73,
+      "error": null
+    },
+    {
+      "idx": 22,
+      "ok": true,
+      "ttft_ms": 1946.4,
+      "total_ms": 1954.47,
+      "error": null
+    },
+    {
+      "idx": 23,
+      "ok": true,
+      "ttft_ms": 2045.36,
+      "total_ms": 2053.59,
+      "error": null
+    },
+    {
+      "idx": 24,
+      "ok": true,
+      "ttft_ms": 1462.14,
+      "total_ms": 1469.79,
+      "error": null
+    },
+    {
+      "idx": 25,
+      "ok": true,
+      "ttft_ms": 1312.31,
+      "total_ms": 1319.74,
+      "error": null
+    },
+    {
+      "idx": 26,
+      "ok": true,
+      "ttft_ms": 1402.45,
+      "total_ms": 1409.83,
+      "error": null
+    },
+    {
+      "idx": 27,
+      "ok": true,
+      "ttft_ms": 1994.7,
+      "total_ms": 2002.53,
+      "error": null
+    },
+    {
+      "idx": 28,
+      "ok": true,
+      "ttft_ms": 2152.48,
+      "total_ms": 2160.66,
+      "error": null
+    },
+    {
+      "idx": 29,
+      "ok": true,
+      "ttft_ms": 1489.73,
+      "total_ms": 1497.9,
+      "error": null
+    }
+  ]
+}

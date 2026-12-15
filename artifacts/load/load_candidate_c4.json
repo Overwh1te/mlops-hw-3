@@ -1,0 +1,225 @@
+{
+  "config": "candidate",
+  "concurrency": 4,
+  "total_requests": 30,
+  "success_count": 30,
+  "error_count": 0,
+  "success_rate": 1.0,
+  "rps": 1.763,
+  "ttft_p50_ms": 2059.53,
+  "ttft_p95_ms": 4014.06,
+  "total_p50_ms": 2067.2,
+  "total_p95_ms": 4022.38,
+  "raw_records": [
+    {
+      "idx": 0,
+      "ok": true,
+      "ttft_ms": 1996.12,
+      "total_ms": 2004.35,
+      "error": null
+    },
+    {
+      "idx": 1,
+      "ok": true,
+      "ttft_ms": 2726.76,
+      "total_ms": 2734.68,
+      "error": null
+    },
+    {
+      "idx": 2,
+      "ok": true,
+      "ttft_ms": 2597.69,
+      "total_ms": 2606.21,
+      "error": null
+    },
+    {
+      "idx": 3,
+      "ok": true,
+      "ttft_ms": 4014.06,
+      "total_ms": 4022.38,
+      "error": null
+    },
+    {
+      "idx": 4,
+      "ok": true,
+      "ttft_ms": 676.01,
+      "total_ms": 684.35,
+      "error": null
+    },
+    {
+      "idx": 5,
+      "ok": true,
+      "ttft_ms": 1447.86,
+      "total_ms": 1457.26,
+      "error": null
+    },
+    {
+      "idx": 6,
+      "ok": true,
+      "ttft_ms": 2317.91,
+      "total_ms": 2326.82,
+      "error": null
+    },
+    {
+      "idx": 7,
+      "ok": true,
+      "ttft_ms": 2117.42,
+      "total_ms": 2126.32,
+      "error": null
+    },
+    {
+      "idx": 8,
+      "ok": true,
+      "ttft_ms": 4132.19,
+      "total_ms": 4141.82,
+      "error": null
+    },
+    {
+      "idx": 9,
+      "ok": true,
+      "ttft_ms": 895.88,
+      "total_ms": 905.28,
+      "error": null
+    },
+    {
+      "idx": 10,
+      "ok": true,
+      "ttft_ms": 1784.72,
+      "total_ms": 1792.73,
+      "error": null
+    },
+    {
+      "idx": 11,
+      "ok": true,
+      "ttft_ms": 2410.1,
+      "total_ms": 2417.2,
+      "error": null
+    },
+    {
+      "idx": 12,
+      "ok": true,
+      "ttft_ms": 2238.66,
+      "total_ms": 2246.68,
+      "error": null
+    },
+    {
+      "idx": 13,
+      "ok": true,
+      "ttft_ms": 3618.94,
+      "total_ms": 3625.97,
+      "error": null
+    },
+    {
+      "idx": 14,
+      "ok": true,
+      "ttft_ms": 1322.95,
+      "total_ms": 1331.7,
+      "error": null
+    },
+    {
+      "idx": 15,
+      "ok": true,
+      "ttft_ms": 1417.64,
+      "total_ms": 1426.04,
+      "error": null
+    },
+    {
+      "idx": 16,
+      "ok": true,
+      "ttft_ms": 2099.07,
+      "total_ms": 2107.56,
+      "error": null
+    },
+    {
+      "idx": 17,
+      "ok": true,
+      "ttft_ms": 1861.42,
+      "total_ms": 1869.95,
+      "error": null
+    },
+    {
+      "idx": 18,
+      "ok": true,
+      "ttft_ms": 3344.58,
+      "total_ms": 3353.79,
+      "error": null
+    },
+    {
+      "idx": 19,
+      "ok": true,
+      "ttft_ms": 1176.64,
+      "total_ms": 1184.71,
+      "error": null
+    },
+    {
+      "idx": 20,
+      "ok": true,
+      "ttft_ms": 1715.19,
+      "total_ms": 1722.91,
+      "error": null
+    },
+    {
+      "idx": 21,
+      "ok": true,
+      "ttft_ms": 2557.65,
+      "total_ms": 2567.3,
+      "error": null
+    },
+    {
+      "idx": 22,
+      "ok": true,
+      "ttft_ms": 1729.77,
+      "total_ms": 1736.95,
+      "error": null
+    },
+    {
+      "idx": 23,
+      "ok": true,
+      "ttft_ms": 3948.38,
+      "total_ms": 3957.47,
+      "error": null
+    },
+    {
+      "idx": 24,
+      "ok": true,
+      "ttft_ms": 764.01,
+      "total_ms": 771.85,
+      "error": null
+    },
+    {
+      "idx": 25,
+      "ok": true,
+      "ttft_ms": 1694.71,
+      "total_ms": 1703.78,
+      "error": null
+    },
+    {
+      "idx": 26,
+      "ok": true,
+      "ttft_ms": 2365.19,
+      "total_ms": 2373.32,
+      "error": null
+    },
+    {
+      "idx": 27,
+      "ok": true,
+      "ttft_ms": 2059.53,
+      "total_ms": 2067.2,
+      "error": null
+    },
+    {
+      "idx": 28,
+      "ok": true,
+      "ttft_ms": 2370.06,
+      "total_ms": 2378.35,
+      "error": null
+    },
+    {
+      "idx": 29,
+      "ok": true,
+      "ttft_ms": 905.04,
+      "total_ms": 913.48,
+      "error": null
+    }
+  ]
+}

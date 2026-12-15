@@ -1,0 +1,225 @@
+{
+  "config": "candidate",
+  "concurrency": 8,
+  "total_requests": 30,
+  "success_count": 30,
+  "error_count": 0,
+  "success_rate": 1.0,
+  "rps": 2.555,
+  "ttft_p50_ms": 3115.98,
+  "ttft_p95_ms": 4610.77,
+  "total_p50_ms": 3123.06,
+  "total_p95_ms": 4619.69,
+  "raw_records": [
+    {
+      "idx": 0,
+      "ok": true,
+      "ttft_ms": 3108.13,
+      "total_ms": 3116.07,
+      "error": null
+    },
+    {
+      "idx": 1,
+      "ok": true,
+      "ttft_ms": 3296.98,
+      "total_ms": 3304.56,
+      "error": null
+    },
+    {
+      "idx": 2,
+      "ok": true,
+      "ttft_ms": 4176.98,
+      "total_ms": 4184.61,
+      "error": null
+    },
+    {
+      "idx": 3,
+      "ok": true,
+      "ttft_ms": 4610.77,
+      "total_ms": 4619.69,
+      "error": null
+    },
+    {
+      "idx": 4,
+      "ok": true,
+      "ttft_ms": 2488.92,
+      "total_ms": 2498.0,
+      "error": null
+    },
+    {
+      "idx": 5,
+      "ok": true,
+      "ttft_ms": 3115.98,
+      "total_ms": 3123.06,
+      "error": null
+    },
+    {
+      "idx": 6,
+      "ok": true,
+      "ttft_ms": 4284.03,
+      "total_ms": 4293.92,
+      "error": null
+    },
+    {
+      "idx": 7,
+      "ok": true,
+      "ttft_ms": 4166.5,
+      "total_ms": 4175.79,
+      "error": null
+    },
+    {
+      "idx": 8,
+      "ok": true,
+      "ttft_ms": 3813.64,
+      "total_ms": 3822.63,
+      "error": null
+    },
+    {
+      "idx": 9,
+      "ok": true,
+      "ttft_ms": 1298.86,
+      "total_ms": 1308.0,
+      "error": null
+    },
+    {
+      "idx": 10,
+      "ok": true,
+      "ttft_ms": 1525.23,
+      "total_ms": 1535.2,
+      "error": null
+    },
+    {
+      "idx": 11,
+      "ok": true,
+      "ttft_ms": 4133.44,
+      "total_ms": 4221.84,
+      "error": null
+    },
+    {
+      "idx": 12,
+      "ok": true,
+      "ttft_ms": 3610.62,
+      "total_ms": 3617.32,
+      "error": null
+    },
+    {
+      "idx": 13,
+      "ok": true,
+      "ttft_ms": 4827.85,
+      "total_ms": 4837.32,
+      "error": null
+    },
+    {
+      "idx": 14,
+      "ok": true,
+      "ttft_ms": 2026.92,
+      "total_ms": 2033.67,
+      "error": null
+    },
+    {
+      "idx": 15,
+      "ok": true,
+      "ttft_ms": 2048.43,
+      "total_ms": 2056.02,
+      "error": null
+    },
+    {
+      "idx": 16,
+      "ok": true,
+      "ttft_ms": 4433.71,
+      "total_ms": 4442.82,
+      "error": null
+    },
+    {
+      "idx": 17,
+      "ok": true,
+      "ttft_ms": 3120.71,
+      "total_ms": 3127.85,
+      "error": null
+    },
+    {
+      "idx": 18,
+      "ok": true,
+      "ttft_ms": 4513.02,
+      "total_ms": 4522.15,
+      "error": null
+    },
+    {
+      "idx": 19,
+      "ok": true,
+      "ttft_ms": 1321.58,
+      "total_ms": 1328.54,
+      "error": null
+    },
+    {
+      "idx": 20,
+      "ok": true,
+      "ttft_ms": 1385.61,
+      "total_ms": 1393.48,
+      "error": null
+    },
+    {
+      "idx": 21,
+      "ok": true,
+      "ttft_ms": 3671.32,
+      "total_ms": 3679.67,
+      "error": null
+    },
+    {
+      "idx": 22,
+      "ok": true,
+      "ttft_ms": 3337.75,
+      "total_ms": 3345.21,
+      "error": null
+    },
+    {
+      "idx": 23,
+      "ok": true,
+      "ttft_ms": 3547.52,
+      "total_ms": 3556.73,
+      "error": null
+    },
+    {
+      "idx": 24,
+      "ok": true,
+      "ttft_ms": 1386.71,
+      "total_ms": 1395.65,
+      "error": null
+    },
+    {
+      "idx": 25,
+      "ok": true,
+      "ttft_ms": 2272.01,
+      "total_ms": 2280.13,
+      "error": null
+    },
+    {
+      "idx": 26,
+      "ok": true,
+      "ttft_ms": 2437.34,
+      "total_ms": 2445.29,
+      "error": null
+    },
+    {
+      "idx": 27,
+      "ok": true,
+      "ttft_ms": 2389.34,
+      "total_ms": 2396.3,
+      "error": null
+    },
+    {
+      "idx": 28,
+      "ok": true,
+      "ttft_ms": 2544.73,
+      "total_ms": 2552.9,
+      "error": null
+    },
+    {
+      "idx": 29,
+      "ok": true,
+      "ttft_ms": 904.04,
+      "total_ms": 911.04,
+      "error": null
+    }
+  ]
+}

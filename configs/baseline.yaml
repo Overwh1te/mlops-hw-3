@@ -1,0 +1,18 @@
+config_version: "baseline-v1.0"
+prompt_version: "prompt-v1.0"
+index_version: "idx-e5-small-v1"
+model:
+  name: "Qwen/Qwen2.5-3B-Instruct"
+  temperature: 0.0
+  max_tokens: 512
+  timeout_sec: 30.0
+retrieval:
+  mode: "vector"
+  top_k: 3
+  min_score: 0.45
+  max_context_chars: 3200
+agent:
+  max_steps: 5
+  max_tool_calls: 4
+  request_timeout_sec: 45.0
+  max_concurrency: 8
